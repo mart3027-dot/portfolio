@@ -10,6 +10,7 @@ window.onload = function() {
     ScrollReveal().reveal('#sholbukimg', { delay : 300 });
 
     const darkButton = document.getElementsByClassName("darkbutton");
+    const toobikButton = document.getElementsByClassName("toobutton")
     const sunLogo = document.getElementsByClassName("sunlogo");
     const sections = document.getElementsByTagName("section");
     const thisStyle = window.getComputedStyle(document.body);
@@ -64,6 +65,10 @@ window.onload = function() {
         }
     }
 
+    function toobikOpenWindow(e){
+        window.open('https://henrymart.itch.io/toobik');
+    }
+
     darkButton[0].addEventListener("click", setMode);
-    
+    toobikButton[0].addEventListener("click", toobikOpenWindow);
 }
