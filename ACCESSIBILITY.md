@@ -1,7 +1,5 @@
 # Accessibility
 
-Findings: Needed two main changes, added text to a link and a change to the contrast between the background and foreground elements.
+Final confirmation of the accessibility score for the portfolio project.
 
-Fixes: removed link from the offending <a>, changed text without proper contrast to be white instead of black.
-
-![alt text](images/accessibility.png "Accessibility Validation Screenshot")
+![alt text](images/confirmlightspeed.png "Lightspeed Accessibility Verification Screenshot")
