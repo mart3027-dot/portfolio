@@ -35,19 +35,24 @@
         <h2>About</h2>
         <p class="abouttext">I'm currently a junior at Michigan State University, studying for both a major in Games and Interactive Media 
         and in Computer Science and Engineering. Most of my work in game development has been focused on the implementation side,
-        working with artists and designers to bring their ideas to life. I'm also a research assistant working with the <a href=
+        working with artists and designers to bring their ideas to life. <br><br>I'm also a research assistant working with the <a href=
         "https://egrlab.uoregon.edu/" target=_blank>Esports and Games Research Lab at the University of Oregon</a>, with most of 
-        my work concerning the intersection between Esports and STEM majors at universities throughout the country.
+        my work concerning the intersection between Esports and STEM majors at universities throughout the country. 
+        As part of my work with the lab, we just released a survey to approximately
+        1,000 Esports students across the country that I helped to design and publish.
         </p>
     </section>
     <section id="projects">
         <h2>Projects</h2>
         <article class="sholbuk">
             <h3>SHOLBUK!</h3>
-            <p class="projecttext">Sholbuk was a survival game I built over the course of around a month over winter break in 2025, primarily to test 
+            <p class="projecttext"><i>Sholbuk!</i> was a survival game I built over the course of around a month over winter break in 2025, primarily to test 
                 my skills on working in 3D environments and designing a procedurally generated, modifiable world that could be saved, loaded, and written to. 
+                <br><br>
                 By the time I had stopped working on the project, the game consisted of a 2000x2000 world that the player could place blocks in and collect resources
-                from, with the loading and building of this world environment taking around 20 seconds. I also implemented a custom volumetric fog shader for this game
+                from, with the loading and building of this world environment taking around 20 seconds. 
+                <br><br>
+                I also implemented a custom volumetric fog shader for this game
                 to help cover loading & decrease the visibility of pop-in, which involved creating a depth-based fog solution that could account for banding and load a 
                 3D noise texture to make fog look more dynamic.
             </p>
@@ -56,26 +61,29 @@
                 <figcaption id="sholbukimg">a screenshot of SHOLBUK!'s procedurally generated gameworld & fog shader.</figcaption>
             </figure>
         </article>
-        <article class="rigidity">
-            <h3>RIGIDITY</h3>
-            <p class="projecttext">Project designed to test the creation of unique shaders to create a heavily stylized
-            3D environment, using a combination of a depth-based outline shader and flat, monochromatic
-            materials to create an aesthetically unique gameworld.
-            </p>
-            <figure>
-                <img src="images/rigidity.png" alt="image of RIGIDITY" class = "bodyimg" id="rigidityimg">
-                <figcaption id="rigidtyimg">a screenshot of RIGIDITY, showing an outline depth shader & monochrome materials being used to achieve a stylized look</figcaption>
-            </figure>
-        </article>
         <article class="toobik">
             <h3>toobik</h3>
-            <p class="projecttext">2D solo project made in a week, with the primary goal being to create a reasonably polished
-            and complete game within a small timespan. Primary technical challenges included the creation 
-            of an effective roguelike leveling system and efficient UI management.
+            <p class="projecttext"><i>toobik</i> was a 2D solo project made in a week over the fall of 2026, with the primary goal being to create a reasonably polished
+            and complete game within a small timespan. <br><br>The main difficulty here was creating an in-depth roguelike leveling system, which involved creating a whole system
+            of card objects with a few consistent variables that were also capable of executing arbitrary actions upon being selected, doing things like spawning turrets 
+            and growing the size of the player's shield.
             </p>
             <figure>
                 <img src="images/toobik.png" alt="image of toobik" class = "bodyimg" id="toobikimg">
                 <figcaption id="toobikimg" class="toobutton" alt="button to open toobik's itch.io page">click on me to try TOOBIK on itch.io!</figcaption>
+            </figure>
+        </article>
+         <article class="rigidity">
+            <h3>RIGIDITY</h3>
+            <p class="projecttext"><i>RIGIDITY</i> was a project I worked on during spring of 2025 to practice creating stylized shaders, both for a full-screen pass
+                and for individual materials. <br><br>This project consisted of two main parts: the first was a full-screen depth outline shader, while the second was a monochromatic 
+                material with a custom lighting solution. <br><br>The outline shader gets the normal and depth buffer, compares them to detect substantial differences, and then draws
+                an outline over any detected hard edges. The monochromatic material factors in the position of additional lights in the scene, like point and spot lights, to 
+                light surfaces and draw shadows.
+            </p>
+            <figure>
+                <img src="images/rigidity.png" alt="image of RIGIDITY" class = "bodyimg" id="rigidityimg">
+                <figcaption id="rigidtyimg">a screenshot of RIGIDITY, showing an outline depth shader & monochrome materials being used to achieve a stylized look</figcaption>
             </figure>
         </article>
     </section>
